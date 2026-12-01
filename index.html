@@ -1,0 +1,557 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#0A0C10" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="KPSS Radar" />
+  <title>KPSS & Resmî Kadro Radarı</title>
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="icon" type="image/svg+xml" href="./icon.svg" />
+  <link rel="apple-touch-icon" href="./icon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-obsidian: #0A0C10;
+      --bg-surface: #121620;
+      --bg-card: #171C28;
+      --border-subtle: rgba(212, 175, 55, 0.18);
+      --gold-primary: #D4AF37;
+      --gold-soft: #F5E6B8;
+      --gold-glow: rgba(212, 175, 55, 0.12);
+      --emerald-badge: #10B981;
+      --text-main: #F4F5F7;
+      --text-muted: #94A3B8;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background: radial-gradient(circle at top right, #181E2E 0%, var(--bg-obsidian) 58%);
+      color: var(--text-main);
+      min-height: 100vh;
+      line-height: 1.6;
+      padding-bottom: env(safe-area-inset-bottom);
+    }
+
+    .container {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 36px 20px 48px;
+    }
+
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 18px;
+      padding-bottom: 26px;
+      border-bottom: 1px solid var(--border-subtle);
+      margin-bottom: 24px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .brand img {
+      width: 46px;
+      height: 46px;
+      border-radius: 12px;
+      border: 1px solid var(--border-subtle);
+    }
+
+    .eyebrow {
+      font-size: 11px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--gold-primary);
+      font-weight: 600;
+      margin-bottom: 4px;
+    }
+
+    h1 {
+      font-size: 26px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      background: linear-gradient(135deg, #FFFFFF 30%, var(--gold-soft) 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .header-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, #D4AF37 0%, #B89028 100%);
+      color: #0A0C10;
+      border: none;
+      padding: 10px 18px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 6px 20px rgba(212, 175, 55, 0.28);
+    }
+
+    .btn-primary.enabled {
+      background: var(--bg-surface);
+      color: var(--emerald-badge);
+      border: 1px solid rgba(16, 185, 129, 0.35);
+      box-shadow: none;
+    }
+
+    .btn-install {
+      background: var(--bg-surface);
+      color: var(--gold-soft);
+      border: 1px solid var(--gold-primary);
+      padding: 10px 18px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+      display: none;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .status-pill {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      padding: 9px 14px;
+      border-radius: 999px;
+      font-size: 12px;
+      color: var(--text-muted);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--emerald-badge);
+      box-shadow: 0 0 10px var(--emerald-badge);
+    }
+
+    .verified-banner {
+      background: rgba(212, 175, 55, 0.06);
+      border: 1px solid var(--border-subtle);
+      border-radius: 12px;
+      padding: 12px 16px;
+      font-size: 13px;
+      color: var(--gold-soft);
+      margin-bottom: 22px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .controls {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 24px;
+    }
+
+    input[type="text"] {
+      flex: 1;
+      min-width: 240px;
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: 12px;
+      padding: 12px 16px;
+      color: var(--text-main);
+      font-size: 14px;
+      outline: none;
+      transition: border-color 0.2s;
+    }
+
+    input[type="text"]:focus {
+      border-color: var(--gold-primary);
+    }
+
+    .filter-btn {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      color: var(--text-muted);
+      padding: 10px 16px;
+      border-radius: 12px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+
+    .filter-btn.active, .filter-btn:hover {
+      background: var(--gold-glow);
+      border-color: var(--gold-primary);
+      color: var(--gold-soft);
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+      gap: 16px;
+    }
+
+    .card {
+      background: linear-gradient(180deg, var(--bg-card) 0%, var(--bg-surface) 100%);
+      border: 1px solid var(--border-subtle);
+      border-radius: 16px;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: transform 0.2s, border-color 0.2s;
+    }
+
+    .card:hover {
+      transform: translateY(-3px);
+      border-color: rgba(212, 175, 55, 0.45);
+    }
+
+    .card-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 12px;
+      gap: 8px;
+    }
+
+    .badge-group {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .badge {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      padding: 4px 10px;
+      border-radius: 6px;
+      background: var(--gold-glow);
+      color: var(--gold-primary);
+      border: 1px solid rgba(212, 175, 55, 0.25);
+    }
+
+    .badge-new {
+      font-size: 10px;
+      font-weight: 700;
+      padding: 3px 8px;
+      border-radius: 6px;
+      background: rgba(16, 185, 129, 0.15);
+      color: var(--emerald-badge);
+      border: 1px solid rgba(16, 185, 129, 0.35);
+    }
+
+    .date {
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    .card-title {
+      font-size: 15px;
+      font-weight: 600;
+      color: var(--text-main);
+      margin-bottom: 16px;
+    }
+
+    .card-footer {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-top: 12px;
+      border-top: 1px solid rgba(255, 255, 255, 0.05);
+    }
+
+    .domain-tag {
+      font-size: 11px;
+      color: var(--text-muted);
+    }
+
+    .card-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--gold-soft);
+      text-decoration: none;
+    }
+
+    .card-link:hover {
+      text-decoration: underline;
+    }
+
+    .empty {
+      grid-column: 1 / -1;
+      text-align: center;
+      padding: 50px 20px;
+      color: var(--text-muted);
+      background: var(--bg-surface);
+      border-radius: 16px;
+      border: 1px dashed var(--border-subtle);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <img src="./icon.svg" alt="KPSS Radar İkon" />
+        <div>
+          <div class="eyebrow">Doğrulanmış Resmî Kurum Uygulaması</div>
+          <h1>KPSS & Kadro Radarı</h1>
+        </div>
+      </div>
+      <div class="header-actions">
+        <button id="installBtn" class="btn-install">Cihaza Yükle (Uygulama)</button>
+        <button id="notifyBtn" class="btn-primary">Bildirim İzni Ver</button>
+        <div class="status-pill">
+          <span class="dot"></span>
+          <span id="last-updated">Yükleniyor...</span>
+        </div>
+      </div>
+    </header>
+
+    <div class="verified-banner">
+      <span>Yalnızca <strong>.gov.tr</strong> resmî kaynakları (ÖSYM, Kariyer Kapısı, Resmî Gazete) taranır.</span>
+      <span id="iosHint" style="font-size:12px; opacity:0.85;">Cihaz bildirimi için önce izin verin</span>
+    </div>
+
+    <div class="controls">
+      <input type="text" id="searchInput" placeholder="Kurum, unvan, branş veya anahtar kelime ara..." />
+      <button class="filter-btn active" data-source="ALL">Tümü</button>
+      <button class="filter-btn" data-source="ÖSYM">ÖSYM</button>
+      <button class="filter-btn" data-source="Kariyer Kapısı">Kariyer Kapısı</button>
+      <button class="filter-btn" data-source="Resmî Gazete">Resmî Gazete</button>
+    </div>
+
+    <div class="grid" id="cardsGrid"></div>
+  </div>
+
+  <script>
+    let allItems = [];
+    let currentSource = 'ALL';
+    let deferredPrompt = null;
+    let swRegistration = null;
+    const STORAGE_KEY = 'kpss_radar_seen_app_ids';
+
+    // Service Worker kaydı
+    if ('serviceWorker' in navigator) {
+      window.addEventListener('load', async () => {
+        try {
+          swRegistration = await navigator.serviceWorker.register('./sw.js');
+          if ('periodicSync' in swRegistration) {
+            const status = await navigator.permissions.query({ name: 'periodic-background-sync' });
+            if (status.state === 'granted') {
+              await swRegistration.periodicSync.register('kpss-daily-sync', {
+                minInterval: 12 * 60 * 60 * 1000
+              });
+            }
+          }
+        } catch (err) {
+          console.log('SW kayıt bilgisi:', err);
+        }
+      });
+    }
+
+    // Cihaza Kurulum (PWA Install Prompt)
+    window.addEventListener('beforeinstallprompt', (e) => {
+      e.preventDefault();
+      deferredPrompt = e;
+      const installBtn = document.getElementById('installBtn');
+      installBtn.style.display = 'inline-flex';
+    });
+
+    document.getElementById('installBtn').addEventListener('click', async () => {
+      if (!deferredPrompt) return;
+      deferredPrompt.prompt();
+      const { outcome } = await deferredPrompt.userChoice;
+      if (outcome === 'accepted') {
+        document.getElementById('installBtn').style.display = 'none';
+      }
+      deferredPrompt = null;
+    });
+
+    // iOS Safari kurulum ipucu
+    const isIos = /iphone|ipad|ipod/.test(window.navigator.userAgent.toLowerCase());
+    const isInStandaloneMode = ('standalone' in window.navigator) && (window.navigator.standalone);
+    if (isIos && !isInStandaloneMode) {
+      document.getElementById('iosHint').textContent = 'iPhone/iPad: Paylaş → "Ana Ekrana Ekle" ile cihaza kurabilirsiniz.';
+    }
+
+    function getSeenIds() {
+      try {
+        return new Set(JSON.parse(localStorage.getItem(STORAGE_KEY) || '[]'));
+      } catch {
+        return new Set();
+      }
+    }
+
+    function saveSeenIds(set) {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(Array.from(set)));
+    }
+
+    function updateNotifyButtonUI() {
+      const btn = document.getElementById('notifyBtn');
+      if (!('Notification' in window)) {
+        btn.textContent = 'Bildirim Desteklenmiyor';
+        btn.disabled = true;
+        return;
+      }
+      if (Notification.permission === 'granted') {
+        btn.textContent = 'Uygulama Bildirimleri Aktif';
+        btn.classList.add('enabled');
+      } else if (Notification.permission === 'denied') {
+        btn.textContent = 'Bildirim Engelli (Ayarlardan Açın)';
+      }
+    }
+
+    async function showAppNotification(title, body, url, tag) {
+      if (swRegistration && swRegistration.showNotification) {
+        await swRegistration.showNotification(title, {
+          body: body,
+          icon: './icon.svg',
+          badge: './icon.svg',
+          tag: tag,
+          vibrate: [200, 100, 200],
+          data: { url: url }
+        });
+      } else {
+        const n = new Notification(title, { body: body, icon: './icon.svg', tag: tag });
+        n.onclick = () => { window.open(url, '_blank'); n.close(); };
+      }
+    }
+
+    async function requestNotificationPermission() {
+      if (!('Notification' in window)) return;
+      const permission = await Notification.requestPermission();
+      updateNotifyButtonUI();
+      if (permission === 'granted') {
+        await showAppNotification(
+          'KPSS & Kadro Radarı',
+          'Uygulama bildirim izni onaylandı. Yeni resmî alım ilanları cihazınıza bildirim olarak düşecek.',
+          './index.html',
+          'welcome-notif'
+        );
+      }
+    }
+
+    async function checkAndNotify(items) {
+      if (!('Notification' in window) || Notification.permission !== 'granted') return;
+      const seen = getSeenIds();
+      const isFirstVisit = seen.size === 0;
+      const freshItems = [];
+
+      items.forEach(item => {
+        if (!seen.has(item.id)) {
+          seen.add(item.id);
+          if (!isFirstVisit) {
+            freshItems.push(item);
+          }
+        }
+      });
+
+      saveSeenIds(seen);
+
+      for (const item of freshItems.slice(0, 5)) {
+        await showAppNotification(
+          `[${item.source}] Yeni Resmî Duyuru`,
+          item.title,
+          item.url,
+          item.id
+        );
+      }
+    }
+
+    async function loadData() {
+      try {
+        const res = await fetch('./data.json?t=' + Date.now());
+        const data = await res.json();
+        document.getElementById('last-updated').textContent = `${data.updated_at} (${data.count} kayıt)`;
+        allItems = data.items || [];
+        await checkAndNotify(allItems);
+        render();
+      } catch (e) {
+        document.getElementById('last-updated').textContent = 'İlk tarama bekleniyor';
+        document.getElementById('cardsGrid').innerHTML = '<div class="empty">Henüz veri dosyası oluşmadı. GitHub Actions sekmesinden iş akışını bir kez çalıştırın.</div>';
+      }
+    }
+
+    function render() {
+      const q = document.getElementById('searchInput').value.toLowerCase();
+      const grid = document.getElementById('cardsGrid');
+      const filtered = allItems.filter(item => {
+        const matchesSource = currentSource === 'ALL' || item.source === currentSource;
+        const matchesQuery = item.title.toLowerCase().includes(q) || item.source.toLowerCase().includes(q);
+        return matchesSource && matchesQuery;
+      });
+
+      if (!filtered.length) {
+        grid.innerHTML = '<div class="empty">Eşleşen resmî ilan veya duyuru bulunamadı.</div>';
+        return;
+      }
+
+      grid.innerHTML = filtered.map(item => `
+        <article class="card">
+          <div>
+            <div class="card-meta">
+              <div class="badge-group">
+                <span class="badge">${item.source}</span>
+                ${item.is_new ? '<span class="badge-new">YENİ</span>' : ''}
+              </div>
+              <span class="date">${item.date}</span>
+            </div>
+            <div class="card-title">${item.title}</div>
+          </div>
+          <div class="card-footer">
+            <span class="domain-tag">${item.domain || 'gov.tr'}</span>
+            <a class="card-link" href="${item.url}" target="_blank" rel="noopener">Resmî Sayfaya Git →</a>
+          </div>
+        </article>
+      `).join('');
+    }
+
+    document.getElementById('notifyBtn').addEventListener('click', requestNotificationPermission);
+    document.getElementById('searchInput').addEventListener('input', render);
+    document.querySelectorAll('.filter-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        currentSource = btn.dataset.source;
+        render();
+      });
+    });
+
+    updateNotifyButtonUI();
+    loadData();
+    setInterval(loadData, 15 * 60 * 1000);
+  </script>
+</body>
+</html>
