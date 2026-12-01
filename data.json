@@ -1,5 +1,294 @@
 {
-  "updated_at": "Henüz tarama yapılmadı",
-  "count": 0,
-  "items": []
+  "updated_at": "01.12.2026 17:45",
+  "count": 32,
+  "items": [
+    {
+      "id": "f99f5909676e0667",
+      "source": "ÖSYM",
+      "domain": "osym.gov.tr",
+      "title": "e-Sınav Merkezleri",
+      "url": "https://www.osym.gov.tr/Sayfa/ESinavMerkezleri                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             ",
+      "date": "01.12.2026",
+      "is_new": false
+    },
+    {
+      "id": "98431665b4f1f56e",
+      "source": "ÖSYM",
+      "domain": "osym.gov.tr",
+      "title": "ÖSYM ve Merkezî Sınavlar Tarihi",
+      "url": "https://www.osym.gov.tr/osym-ve-merkez-sinavlar-tarihi-20260923101658054",
+      "date": "01.12.2026",
+      "is_new": false
+    },
+    {
+      "id": "80349bcc17e5f9b6",
+      "source": "ÖSYM",
+      "domain": "osym.gov.tr",
+      "title": "Kurum Sınavları ve Diğerleri",
+      "url": "https://www.osym.gov.tr/SinavGrubu/Hepsi                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   ",
+      "date": "01.12.2026",
+      "is_new": false
+    },
+    {
+      "id": "6c2907647d48f8df",
+      "source": "ÖSYM",
+      "domain": "osym.gov.tr",
+      "title": "1 Aralık 2026 2026 Zorunlu Yabancı Dil Hazırlık Sınıflarında Başarısız Olan Öğrencilerin Türkçe Öğretim Yapan Yükseköğretim Programlarına Yerleştirme Sonuçları Açıklandı",
+      "url": "https://www.osym.gov.tr/2026-zorunlu-yabanci-dil-hazirlik-siniflarinda-basarisiz-olan-ogrencilerin-turkce-ogretim-yapan-yuksekogretim-programlarina-yerlestirme-sonuclari-aciklandi",
+      "date": "01.12.2026",
+      "is_new": false
+    },
+    {
+      "id": "cb6ae7756dd6f2e8",
+      "source": "ÖSYM",
+      "domain": "osym.gov.tr",
+      "title": "30 Kasım 2026 2026 Adalet Bakanlığı İcra Müdür ve İcra Müdür Yardımcılarını Seçme Sınavı (2026-İcra): Sınava Giriş Belgeleri Erişime Açıldı",
+      "url": "https://www.osym.gov.tr/xx-kasim-2026-2026-adalet-bakanligi-icra-mudur-ve-icra-mudur-yardimcilarini-secme-sinavi-2026-icra-sinava-giris-belgeleri-erisime-acildi",
+      "date": "01.12.2026",
+      "is_new": false
+    },
+    {
+      "id": "742ead361d4544fd",
+      "source": "ÖSYM",
+      "domain": "osym.gov.tr",
+      "title": "27 Kasım 2026 2026-EUS ve 2026-STS Eczacılık: Sınav Sonuçları Açıklandı",
+      "url": "https://www.osym.gov.tr/2026-eus-ve-2026-sts-eczacilik-sinav-sonuclari-aciklandi",
+      "date": "01.12.2026",
+      "is_new": false
+    },
+    {
+      "id": "b9300b874f794cce",
+      "source": "ÖSYM",
+      "domain": "osym.gov.tr",
+      "title": "27 Kasım 2026 2026-EUS ve 2026-STS Eczacılık: Sınav Sonuçları Açıklandı",
+      "url": "https://www.osym.gov.tr/2026-eus-ve-2026-sts-eczacilik-sinav-sonuclari-aciklandi-20261126134944957",
+      "date": "01.12.2026",
+      "is_new": false
+    },
+    {
+      "id": "f7d7c70127890745",
+      "source": "ÖSYM",
+      "domain": "osym.gov.tr",
+      "title": "27 Kasım 2026 2026 KPSS Ortaöğretim Sınavı: Branş Bazında Sıralamalar",
+      "url": "https://www.osym.gov.tr/2026-kpss-ortaogretim-sinavi-brans-bazinda-siralamalar",
+      "date": "01.12.2026",
+      "is_new": false
+    },
+    {
+      "id": "433db41e1eba8dfa",
+      "source": "ÖSYM",
+      "domain": "osym.gov.tr",
+      "title": "26 Kasım 2026 2026-DUS 2. Dönem Sınavı ile 2026-STS Diş Hekimliği 2. Dönem Sınavı: Cevap Kâğıtları ve Aday Cevapları Erişime Açıldı",
+      "url": "https://www.osym.gov.tr/2026-dus-2-donem-sinavi-ile-2026-sts-dis-hekimligi-2-donem-sinavi-cevap-kgitlari-ve-aday-cevaplari-erisime-acildi",
+      "date": "01.12.2026",
+      "is_new": false
+    },
+    {
+      "id": "0553b46188901d28",
+      "source": "ÖSYM",
+      "domain": "osym.gov.tr",
+      "title": "26 Kasım 2026 2026-DUS 2. Dönem Sınavı ile 2026-STS Diş Hekimliği 2. Dönem Sınavı: Cevap Kâğıtları ve Aday Cevapları Erişime Açıldı",
+      "url": "https://www.osym.gov.tr/2026-dus-2-donem-sinavi-ile-2026-sts-dis-hekimligi-2-donem-sinavi-cevap-kgitlari-ve-aday-cevaplari-erisime-acildi-20261126151708406",
+      "date": "01.12.2026",
+      "is_new": false
+    },
+    {
+      "id": "bda80248464386b0",
+      "source": "ÖSYM",
+      "domain": "osym.gov.tr",
+      "title": "26 Kasım 2026 2026-DUS 2. Dönem ve 2026-STS Diş Hekimliği 2. Dönem: Sınav Sonuçları Açıklandı",
+      "url": "https://www.osym.gov.tr/2026-dus-2-donem-ve-2026-sts-dis-hekimligi-2-donem-sinav-sonuclari-aciklandi",
+      "date": "01.12.2026",
+      "is_new": false
+    },
+    {
+      "id": "f10127c127218d97",
+      "source": "ÖSYM",
+      "domain": "osym.gov.tr",
+      "title": "26 Kasım 2026 2026-DUS 2. Dönem ve 2026-STS Diş Hekimliği 2. Dönem: Sınav Sonuçları Açıklandı",
+      "url": "https://www.osym.gov.tr/2026-dus-2-donem-ve-2026-sts-dis-hekimligi-2-donem-sinav-sonuclari-aciklandi-20261126151037599",
+      "date": "01.12.2026",
+      "is_new": false
+    },
+    {
+      "id": "8d6766f50ad767c1",
+      "source": "ÖSYM",
+      "domain": "osym.gov.tr",
+      "title": "26 Kasım 2026 2026-YÖK-YKDS Sınavı ile 2026-ALES/3 Sınavı İçin Sınav Günü Açık Tutulacak İl/İlçe Nüfus Müdürlükleri",
+      "url": "https://www.osym.gov.tr/2026-yok-ykds-sinavi-ile-2026-ales3-sinavi-icin-sinav-gunu-acik-tutulacak-ililce-nufus-mudurlukleri",
+      "date": "01.12.2026",
+      "is_new": false
+    },
+    {
+      "id": "ebdf3c194b2a6983",
+      "source": "ÖSYM",
+      "domain": "osym.gov.tr",
+      "title": "26 Kasım 2026 2026-YÖK-YKDS Sınavı ile 2026-ALES/3 Sınavı İçin Sınav Günü Açık Tutulacak İl/İlçe Nüfus Müdürlükleri",
+      "url": "https://www.osym.gov.tr/2026-yok-ykds-sinavi-ile-2026-ales3-sinavi-icin-sinav-gunu-acik-tutulacak-ililce-nufus-mudurlukleri-20261125113456462",
+      "date": "01.12.2026",
+      "is_new": false
+    },
+    {
+      "id": "1a921e1ecfd9aa8b",
+      "source": "ÖSYM",
+      "domain": "osym.gov.tr",
+      "title": "25 Kasım 2026 2026-KPSS Din Hizmetleri Alan Bilgisi (DHBT) Sınavı Cevap Kâğıtları ve Aday Cevapları Erişime Açıldı",
+      "url": "https://www.osym.gov.tr/2026-kpss-din-hizmetleri-alan-bilgisi-dhbt-sinavi-cevap-kgitlari-ve-aday-cevaplari-erisime-acildi",
+      "date": "01.12.2026",
+      "is_new": false
+    },
+    {
+      "id": "7e641fa951e26f7c",
+      "source": "ÖSYM",
+      "domain": "osym.gov.tr",
+      "title": "25 Kasım 2026 2026-KPSS Din Hizmetleri Alan Bilgisi (DHBT) Sınavı Sonuçları Açıklandı",
+      "url": "https://www.osym.gov.tr/2026-kpss-din-hizmetleri-alan-bilgisi-dhbt-sinavi-sonuclari-aciklandi",
+      "date": "01.12.2026",
+      "is_new": false
+    },
+    {
+      "id": "a4ef553ecdb85db5",
+      "source": "ÖSYM",
+      "domain": "osym.gov.tr",
+      "title": "19 Kasım 2026 2026-GUY/2 ile 2026-YDS/2 İçin Sınav Günü Açık Tutulacak İl/İlçe Nüfus Müdürlükleri",
+      "url": "https://www.osym.gov.tr/2026-guy2-ile-2026-yds2-icin-sinav-gunu-acik-tutulacak-ililce-nufus-mudurlukleri",
+      "date": "01.12.2026",
+      "is_new": false
+    },
+    {
+      "id": "1c54e23c28441335",
+      "source": "ÖSYM",
+      "domain": "osym.gov.tr",
+      "title": "19 Kasım 2026 2026-GUY/2 ile 2026-YDS/2 İçin Sınav Günü Açık Tutulacak İl/İlçe Nüfus Müdürlükleri",
+      "url": "https://www.osym.gov.tr/2026-guy2-ile-2026-yds2-icin-sinav-gunu-acik-tutulacak-ililce-nufus-mudurlukleri-20261117143822082",
+      "date": "01.12.2026",
+      "is_new": false
+    },
+    {
+      "id": "d26bed9340451f76",
+      "source": "ÖSYM",
+      "domain": "osym.gov.tr",
+      "title": "19 Kasım 2026 2026-Sayıştay Eleme Sınavı Sonuçları Açıklandı",
+      "url": "https://www.osym.gov.tr/2026-sayistay-eleme-sinavi-sonuclari-aciklandi",
+      "date": "01.12.2026",
+      "is_new": false
+    },
+    {
+      "id": "e0a75b187600f930",
+      "source": "ÖSYM",
+      "domain": "osym.gov.tr",
+      "title": "19 Kasım 2026 2026-KPSS Ortaöğretim Sınavı: Cevap Kâğıtları ve Aday Cevapları Erişime Açıldı",
+      "url": "https://www.osym.gov.tr/2026-kpss-ortaogretim-sinavi-cevap-kgitlari-ve-aday-cevaplari-erisime-acildi",
+      "date": "01.12.2026",
+      "is_new": false
+    },
+    {
+      "id": "978eb91c3abad2fd",
+      "source": "ÖSYM",
+      "domain": "osym.gov.tr",
+      "title": "18 Kasım 2026 2026-ALES/3: Sınava Giriş Belgeleri Erişime Açıldı",
+      "url": "https://www.osym.gov.tr/2026-ales3-sinava-giris-belgeleri-erisime-acildi",
+      "date": "01.12.2026",
+      "is_new": false
+    },
+    {
+      "id": "e7b1ccd20c99ef72",
+      "source": "ÖSYM",
+      "domain": "osym.gov.tr",
+      "title": "16 Kasım 2026 2026-GUY/2 Sınava Giriş Belgeleri Erişime Açıldı",
+      "url": "https://www.osym.gov.tr/2026-guy2-sinava-giris-belgeleri-erisime-acildi",
+      "date": "01.12.2026",
+      "is_new": false
+    },
+    {
+      "id": "49e7bcec5ec6783f",
+      "source": "ÖSYM",
+      "domain": "osym.gov.tr",
+      "title": "12 Kasım 2026 2026 KPSS Ön Lisans Sınavı: Branş Bazında Sıralamalar",
+      "url": "https://www.osym.gov.tr/2026-kpss-on-lisans-sinavi-brans-bazinda-siralamalar",
+      "date": "01.12.2026",
+      "is_new": false
+    },
+    {
+      "id": "5279bb964c1e9825",
+      "source": "ÖSYM",
+      "domain": "osym.gov.tr",
+      "title": "12 Kasım 2026 2026-YDS/2 Sınava Giriş Belgeleri Erişime Açıldı",
+      "url": "https://www.osym.gov.tr/2026-yds2-sinava-giris-belgeleri-erisime-acildi",
+      "date": "01.12.2026",
+      "is_new": false
+    },
+    {
+      "id": "b656c617237c989b",
+      "source": "ÖSYM",
+      "domain": "osym.gov.tr",
+      "title": "12 Kasım 2026 2026 Elektronik İngilizce Yeterlik Sınavı/Electronic-Test of English Proficiency (e-TEP 2026/4): Sınava Giriş Belgeleri Erişime Açıldı",
+      "url": "https://www.osym.gov.tr/2026-elektronik-ingilizce-yeterlik-sinavielectronic-test-of-english-proficiency-e-tep-20264-sinava-giris-belgeleri-erisime-acildi",
+      "date": "01.12.2026",
+      "is_new": false
+    },
+    {
+      "id": "dd5688f2d6a0c0d4",
+      "source": "ÖSYM",
+      "domain": "osym.gov.tr",
+      "title": "12 Kasım 2026 2026-YKS Kapsamında Spor Bilimleri İçin Özel Yetenek Sınavı (ÖZYES): Ek Yerleştirme Sonuçları Açıklandı",
+      "url": "https://www.osym.gov.tr/2026-yks-kapsaminda-spor-bilimleri-icin-ozel-yetenek-sinavi-ozyes-ek-yerlestirme-sonuclari-aciklandi",
+      "date": "01.12.2026",
+      "is_new": false
+    },
+    {
+      "id": "1cda00cad335102d",
+      "source": "ÖSYM",
+      "domain": "osym.gov.tr",
+      "title": "12 Kasım 2026 2026 YKS Spor Bilimleri İçin Özel Yetenek Sınavı Ek Yerleştirme Sonuçlarına İlişkin Sayısal Bilgiler",
+      "url": "https://www.osym.gov.tr/2026-yks-spor-bilimleri-icin-ozel-yetenek-sinavi-ek-yerlestirme-sonuclarina-iliskin-sayisal-bilgiler",
+      "date": "01.12.2026",
+      "is_new": false
+    },
+    {
+      "id": "d0bcfa8f9185daa9",
+      "source": "ÖSYM",
+      "domain": "osym.gov.tr",
+      "title": "11 Kasım 2026 2024-EKPSS: Branş Bazında Sıralamaların Güncellenmesi",
+      "url": "https://www.osym.gov.tr/2024-ekpss-brans-bazinda-siralamalarin-guncellenmesi",
+      "date": "01.12.2026",
+      "is_new": false
+    },
+    {
+      "id": "fcd25001ca1870ff",
+      "source": "ÖSYM",
+      "domain": "osym.gov.tr",
+      "title": "11 Kasım 2026 2026-EKPSS: Branş Bazında Sıralamalar",
+      "url": "https://www.osym.gov.tr/2026-ekpss-brans-bazinda-siralamalar",
+      "date": "01.12.2026",
+      "is_new": false
+    },
+    {
+      "id": "7704405328e5b2a9",
+      "source": "ÖSYM",
+      "domain": "osym.gov.tr",
+      "title": "11 Kasım 2026 e-YDS 2026/11 (Farsça/İngilizce) Sınavı ile 2026 Tarım ve Orman Bakanlığı Bitki Koruma Ürünleri Bayi ve Toptancılık Yazılı Sınavı (2026-BKUBTS): İstanbul İlinde Sınava Girecek Adaylara İlişkin Açıklama",
+      "url": "https://www.osym.gov.tr/e-yds-202611-farscaingilizce-sinavi-ile-2026-tarim-ve-orman-bakanligi-bitki-koruma-urunleri-bayi-ve-toptancilik-yazili-sinavi-2026-bkubts-istanbul-ilinde-sinava-girecek-adaylara-iliskin-aciklama-20261111151211169",
+      "date": "01.12.2026",
+      "is_new": false
+    },
+    {
+      "id": "ad0e2f08b717589f",
+      "source": "Kariyer Kapısı",
+      "domain": "kariyerkapisi.gov.tr",
+      "title": "Kurum Seçiniz İlan Türünü Seçiniz İl Seçiniz Kurum/Birim Aktif İlanlar Bitiş Tarihi Şu an aktif bir ilan bulunmamaktadır.",
+      "url": "https://kariyerkapisi.gov.tr/isealim",
+      "date": "01.12.2026",
+      "is_new": false
+    },
+    {
+      "id": "c6d94b2d35f23834",
+      "source": "Kariyer Kapısı",
+      "domain": "kariyerkapisi.gov.tr",
+      "title": "Şu an aktif bir ilan bulunmamaktadır.",
+      "url": "https://kariyerkapisi.gov.tr/isealim",
+      "date": "01.12.2026",
+      "is_new": false
+    }
+  ]
 }
