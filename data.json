@@ -1,5 +1,5 @@
 {
-  "updated_at": "01.12.2026 18:03",
+  "updated_at": "02.12.2026 09:02",
   "count": 11,
   "confirmed_count": 3,
   "review_count": 8,
@@ -10,14 +10,14 @@
       "domain": "dokuman.osym.gov.tr",
       "title": "3 Temmuz 2026 KPSS-2026/1: Bazı Kamu Kurum ve Kuruluşlarının Kadro ve Pozisyonlarına Yerleştirme Yapmak İçin Tercih Kılavuzu ve Tablolar",
       "url": "https://dokuman.osym.gov.tr/pdfdokuman/2015/KPSS/Tercih1/KPSS2015-1TERCIHKILAVUZUgenelbilgiler22062015.pdf",
-      "date": "01.12.2026",
+      "date": "02.12.2026",
       "status": "confirmed",
       "status_label": "P94 için uygun",
       "evidence": "İlan metninde personel alımı bağlamında KPSS P94 ifadesi bulundu.",
       "deadline": "",
       "application_status": "Son başvuru tarihi metinden çıkarılamadı",
       "details": "alınmış olan kadroları ve pozisyonları, bunlar için aranan nitelikler ile kontenjanlarını kapsamaktadır. 1.3 Adayların bu kılavuzda yer alan kadro ve pozisyonları tercih edebilmeleri için, 5-6 Temmuz 201 4 ve 27-28 Eylül 2014 tarihlerinde yapılmış olan Kamu Personel Seçme Sınavlarından (2014-KPSS Lisans ve 20 14-KPSS Ortaöğretim/Önlisans) birine girmiş ve bu sınavların en az birinden ilgili KPSS puanını almış olmaları gerekir. 1.4 Yerleştirme işlemlerinde ortaöğretim mezunları için KPSSP94, önlisans mezunları için KPSSP93 ve lisans mezunları için KPSSP3 puanı kullanılacaktır. Ancak, Danıştay 12.Daire Başkanlığının 27/06/2013 tarihli ve E:2009/5045, K:2013/5796 sa yılı kararı gereğince Teknik Hiz metler ve Sağlık Hizmetl eri ve Yardımcı Sağlık Hizmetleri sınıflarına dahil adayların ihraz etmiş oldukları unvanlara ilişkin kadrolara(Tekniker, Teknisyen, Hemşire, Ebe, Sağlık Memuru, Sağlık Teknisyeni, Sağlık Teknikeri gibi kadrolara) başvurmak istedikleri takdirde, KPSS tercih işlemlerinde en üst öğrenim düzeyinden KPSS’ye girerek elde etmiş oldukları puanları ile alt öğrenim düzey(ler)indeki kadrolara başvuru yapabileceklerdir. 1.5 İlgili Yönetmelik hükümleri çerçevesinde yapılan merkezi yerleştirme sonucu B grubuna ait herh angi bir kadro veya pozisyona yerleştirilen adaylar, daha sonraki personel alımları için yerleştirmelerine esas alınan puanla başvuruda bulu",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "fa3bd8aec7b1884de205",
@@ -25,14 +25,14 @@
       "domain": "dokuman.osym.gov.tr",
       "title": "Genel Bilgiler",
       "url": "https://dokuman.osym.gov.tr/pdfdokuman/2026/KPSS/TERCIH1/kilavuz_t1d03072026.pdf",
-      "date": "01.12.2026",
+      "date": "02.12.2026",
       "status": "confirmed",
       "status_label": "P94 için uygun",
       "evidence": "İlan metninde personel alımı bağlamında KPSS P94 ifadesi bulundu.",
       "deadline": "",
       "application_status": "Son başvuru tarihi metinden çıkarılamadı",
       "details": "ları ve pozisyonları, bunlar için aranan nitelikler ile kontenjanlarını kapsamaktadır. 1.3 Adayların bu kılavuzda yer alan kadro ve pozisyonları tercih edebilmeleri için, 14 Temmuz 2024, 1 Eylül 2024 ve 15 Eylül 2024 tarihlerinde yapılmış olan Kamu Personel Seçme Sınavlarından (2024-KPSS Lisans, 2024- KPSS Ön Lisans ve 2024-KPSS Ortaöğretim) birine girmiş ve bu sınavların en az birinden ilgili KPSS puanını almış olmaları gerekir. 1.4 Yerleştirme işlemlerinde ortaöğretim mezunları için KPSSP94, ön lisans mezunları için KPSSP93 ve lisans mezunları için KPSSP3 puanı kullanılacaktır. 1.5 İlgili Yönetmelik hükümleri çerçevesinde yapılan merkezi yerleştirme sonucu B grubuna ait herhangi bir kadro veya pozisyona yerleştirilen adaylar, daha sonraki personel alımları için yerleştirmelerine esas alınan puanla başvuruda bulunamazlar. 2. TERCİHLERİN YAPILMASI İÇİN GENEL BİLGİLER Tercihlerin geçerli olabilmesi için tercihlerin ÖSYM’ye internetle gönderildiği gün itibarı yla, sınava girilen öğrenim düzeyindeki bir okuldan veya programdan mezun olunması zorunludur. Tercihlerin internetle ÖSYM’ye gönderildiği gün itibarıyla mezun durumda bulunmayan adayların, yerleştirilmeleri yapılmış olsa bile, atamaları yapılmayacaktır. Adayların boş kadrolara ve pozisyonlara yerleştirme işlemlerine alınabilmeleri için tercihlerin kurallara uygun olarak yapılması ve yapılan ter",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "39e499ecf9560ad302f6",
@@ -47,7 +47,7 @@
       "deadline": "",
       "application_status": "Son başvuru tarihi metinden çıkarılamadı",
       "details": "Günlük Resmî Gazete PDF'sinde P94 ve personel alımı ifadeleri bulundu. İlan metnindeki pozisyon şartlarını resmî PDF üzerinden kontrol edin.",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "1d3ebccf6ddb710fadf1",
@@ -55,14 +55,14 @@
       "domain": "dokuman.osym.gov.tr",
       "title": "2026 Özel Yetenek Sınavı (ÖZYES) Ek Tercih Kılavuzu",
       "url": "https://dokuman.osym.gov.tr/web/2026/10/2026-ozel-yetenek-sinavi-ozyes-ek-tercih-kilavuzu-hcqb3z-27141254.pdf",
-      "date": "01.12.2026",
+      "date": "02.12.2026",
       "status": "review",
       "status_label": "İncelenmeli",
       "evidence": "Ortaöğretim/personel alımı ifadesi var; P94 şartı açıkça doğrulanamadı.",
       "deadline": "",
       "application_status": "Son başvuru tarihi metinden çıkarılamadı",
       "details": "1 2026-YKS SPOR BİLİMLERİ İÇİN ÖZEL YETENEK SINAVI (ÖZYES) EK YERLEŞTİRME TERCİH KILAVUZU GENEL BİLGİLER 2026-2027 öğretim yılı için YKS kapsamında; yükseköğretim kurumlarının özel yetenek sınavı ile öğrenci alan spor programlarına kabul edilecek öğrenciler için merkezî yerleştirmede kontenjanı dolmayan veya yerleşen adayların kaydolmaması nedeniyle boş kalan kontenjanlara, ÖSYM tarafından ek yerleştir me yapılacaktır. Yerleştirme işleminde, 202 6-YKS Spor Bilimleri İçin Özel Yetenek Sınavı (ÖZYES) Kılavuzu ile bu kılavuzda yer alan ilke ve kurallar uy gulanacaktır. Bu sebeple tercih bildiriminde bulunacak adayların tercihlerini yapmadan önce kılavuzları dikkatle incelemeleri gerekmektedir. ",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "8abf7583400dda1bac80",
@@ -70,14 +70,14 @@
       "domain": "dokuman.osym.gov.tr",
       "title": "2026-ÖZYES Tercih Kılavuzu",
       "url": "https://dokuman.osym.gov.tr/web/2026/9/2026-ozyes-tercih-kilavuzu-on-bilgi-joy4tt-22144107.pdf",
-      "date": "01.12.2026",
+      "date": "02.12.2026",
       "status": "review",
       "status_label": "İncelenmeli",
       "evidence": "Ortaöğretim/personel alımı ifadesi var; P94 şartı açıkça doğrulanamadı.",
       "deadline": "",
       "application_status": "Son başvuru tarihi metinden çıkarılamadı",
       "details": "1 2026-YKS SPOR BİLİMLERİ İÇİN ÖZEL YETENEK SINAVI (ÖZYES) TERCİH KILAVUZU GENEL BİLGİLER 2026-2027 öğretim yılı için YKS kapsamında; yükseköğretim kurumlarının özel yetenek sınavı ile öğrenci alan spor programlarına kabul edilecek öğrenciler, merkezi Özel Yetenek Sınavı (ÖZYES) sonuçlarına göre tercih bildiriminde bulunacaklar ve yükseköğretim programlarına Ölçme, Seçme ve Yerleştirme Merkezi Başkanlığı (ÖSYM) tarafından merkezi olarak yerleştirileceklerdir. Yerleştirme işleminde, 202 6-YKS Spor Bilimleri İçin Özel Yetenek Sınavı (ÖZYES) Kılavuzu ile bu kılavuzda yer alan ilke ve kurallar uygulanacaktır. Bu nedenle tercih bildiriminde bulunacak adayların tercihlerini yapmadan önce kılavuzla",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "ab660dabcf8ecc893c94",
@@ -85,14 +85,14 @@
       "domain": "dokuman.osym.gov.tr",
       "title": "2026-Yükseköğretim Programlarına Ek Yerleştirme Kılavuzu",
       "url": "https://dokuman.osym.gov.tr/web/2026/9/2026-yuksekogretim-programlarina-ek-yerlestirme-kilavuzu-f2ttjv-17130413.pdf",
-      "date": "01.12.2026",
+      "date": "02.12.2026",
       "status": "review",
       "status_label": "İncelenmeli",
       "evidence": "Ortaöğretim/personel alımı ifadesi var; P94 şartı açıkça doğrulanamadı.",
       "deadline": "",
       "application_status": "Son başvuru tarihi metinden çıkarılamadı",
       "details": "2026 YÜKSEKÖĞRETİM KURUMLARI SINAVI (YKS) YÜKSEKÖĞRETİM PROGRAMLARINA EK YERLEŞTİRME KILAVUZU DİKKAT: Tercih bildirim işleminizi tamamladıktan sonra “Tercih Süresi” içerisinde https://ais.osym.gov.tr internet adresinden tercihlerinizde değişiklik/düzeltme yapabilirsiniz. Tercih işleminizi yaptıktan sonra süresi içinde ek yerleştirme ücretini yatırarak tercih işleminizi tamamlayınız ve “Tercih Süresi” içerisinde https://ais.osym.gov.tr internet adresinden tercih bilgilerinizi mutlaka kontrol ederek yazıcıdan tercih listenizin bir dökümünü edinerek saklayınız. Bu Kılavuzun yayımlanması ve uygulanması, Yükseköğretim Genel Kurulunun 10.09.2026 tarihli kararı ile kabul edilmiştir. İ Ç İ N D E K İ",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "bbf6dae87ab32f09ac12",
@@ -100,14 +100,14 @@
       "domain": "dokuman.osym.gov.tr",
       "title": "KPSS-2026/1 Yerleştirme Sonuçlarına İlişkin En Küçük ve En Büyük Puanlar (ORTAÖĞRETİM)",
       "url": "https://dokuman.osym.gov.tr/web/2026/7/kpss-20261-yerlestirme-sonuclarina-liskin-en-kucuk-ve-en-buyuk-puanlar-ortaogretm-2477sk0t.pdf",
-      "date": "01.12.2026",
+      "date": "02.12.2026",
       "status": "review",
       "status_label": "İncelenmeli",
       "evidence": "Ortaöğretim/personel alımı ifadesi var; P94 şartı açıkça doğrulanamadı.",
       "deadline": "",
       "application_status": "Son başvuru tarihi metinden çıkarılamadı",
       "details": "Program Kodu Program Adı Kadro Ünvanı Kontenjan Sayısı Yerleşen Aday Sayısı Boş Kalan Kontenjan Sayısı En Küçük Puan En Büyük Puan 101011662 ÇANKIRI İL ÖZEL İDARESİ / ÇANKIRI / MERKEZ BEKÇİ 4 4 0 93,84976 96,93223 101011669 DEVLET DEMİRYOLLARI TAŞIMACILIK A.Ş GENEL MÜDÜRLÜĞÜ / AFYONKARAHİSAR / TAŞRA TEKNİSYEN 1 1 0 80,17438 80,17438 101011676 DEVLET DEMİRYOLLARI TAŞIMACILIK A.Ş GENEL MÜDÜRLÜĞÜ / ANKARA / TAŞRA TEKNİSYEN 1 1 0 74,25824 74,25824 101011683 DEVLET DEMİRYOLLARI TAŞIMACILIK A.Ş GENEL MÜDÜRLÜĞÜ / ÇANKIRI / TAŞRA TEKNİSYEN 1 1 0 72,63270 72,63270 101011690 DEVLET DEMİRYOLLARI TAŞIMACILIK A.Ş GENEL MÜDÜRLÜĞÜ / DİYARBAKIR / TAŞRA TEKNİSYEN 1 1 0 72,76103 72,76103 101011697 DEVLET DEMİ",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "b1c7b89d60b3dba1d8b4",
@@ -115,14 +115,14 @@
       "domain": "www.osym.gov.tr",
       "title": "3 Temmuz 2026 KPSS-2026/1: Bazı Kamu Kurum ve Kuruluşlarının Kadro ve Pozisyonlarına Yerleştirme Yapmak İçin Tercih Kılavuzu ve Tablolar",
       "url": "https://www.osym.gov.tr/kpss20261-bazi-kamu-kurum-ve-kuruluslarinin-kadro-ve-pozisyonlarina-yerlestirme-yapmak-icin-tercih-kilavuzu-ve-tablolar",
-      "date": "01.12.2026",
+      "date": "02.12.2026",
       "status": "review",
       "status_label": "İncelenmeli",
       "evidence": "Ortaöğretim/personel alımı ifadesi var; P94 şartı açıkça doğrulanamadı.",
       "deadline": "",
       "application_status": "Son başvuru tarihi metinden çıkarılamadı",
       "details": "KPSS-2026/1: Bazı Kamu Kurum ve Kuruluşlarının Kadro ve Pozisyonlarına Yerleştirme Yapmak İçin Tercih Kılavuzu ve Tablolar | T.C. Ölçme, Seçme ve Yerleştirme Merkezi Başkanlığı 444 OSYM (6796) Eşdeğerlikler Dilekçe Hakkında Şifremi Unuttum Sonuç Belgesi Doğrulama Yasaklı ve İzinli Belgeler KURUMSAL Başkan Önceki Başkanlar Hakkında Teşkilat Mevzuat Koordinatörlükler e-Sınav Merkezleri ÖSYM ve Merkezî Sınavlar Tarihi 50. Yıl Özel Sayısı Faaliyet Bülteni E-İŞLEMLER Sonuçlar Ödemeler Aday İşlemleri Görevli İşlemleri SINAVLAR e-TEP YKS KPSS EKPSS ALES TUS YDS DGS DUS YDUS EUS YÖKDİL TR-YÖS Kurum Sınavları ve Diğerleri DUYURULAR İLETİŞİM Türkçe English Arabic Sınav Takvimi Türkçe English Arabic Sı",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "63b4fbde16ebe467ba6e",
@@ -130,14 +130,14 @@
       "domain": "dokuman.osym.gov.tr",
       "title": "TABLO-1. Ortaöğretim Mezunlarının Tercihleri Arasında Gösterebileceği Kadro ve Pozisyonlar",
       "url": "https://dokuman.osym.gov.tr/pdfdokuman/2026/KPSS/TERCIH1/tablo1_t1d03072026.pdf",
-      "date": "01.12.2026",
+      "date": "02.12.2026",
       "status": "review",
       "status_label": "İncelenmeli",
       "evidence": "Ortaöğretim/personel alımı ifadesi var; P94 şartı açıkça doğrulanamadı.",
       "deadline": "",
       "application_status": "Son başvuru tarihi metinden çıkarılamadı",
       "details": "TABLO-1. Ortaöğretim Mezunlarının Tercihleri Arasında Gösterebileceği Kadro ve Pozisyonlar KPSS 2026/1 ÖSYM KODU SBB KAYIT NO KURUM ADI İSTİHDAM ŞEKLİ KADRO-ÜNVAN İL İLÇE TEŞKİLAT HİZMET SINIFI DERECE ADET Nit1 Nit2 Nit3 Nit4 Nit5 Nit6 101011662 75282 ÇANKIRI İL ÖZEL İDARESİ MEMUR BEKÇİ ÇANKIRI MERKEZ MERKEZ YH 11 4 2001 101011669 75419 DEVLET DEMİRYOLLARI TAŞIMACILIK A.Ş GENEL MÜDÜRLÜĞÜ KİT SÖZLEŞMELİ PERSONEL TEKNİSYEN AFYONKARAHİSAR TÜM İLÇELER TAŞRA 1 2086 7300 7368 101011676 75416 DEVLET DEMİRYOLLARI TAŞIMACILIK A.Ş GENEL MÜDÜRLÜĞÜ KİT SÖZLEŞMELİ PERSONEL TEKNİSYEN ANKARA TÜM İLÇELER TAŞRA 1 2086 7300 7368 101011683 75434 DEVLET DEMİRYOLLARI TAŞIMACILIK A.Ş GENEL MÜDÜRLÜĞÜ KİT SÖZLEŞMEL",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "0c3c08454cc409d4012c",
@@ -145,14 +145,14 @@
       "domain": "www.osym.gov.tr",
       "title": "2 Şubat 2026 2026-EKPSS: Sınav Sonucu ile Yapılan Yerleştirme Sonuçlarına İlişkin Sayısal Bilgiler",
       "url": "https://www.osym.gov.tr/2026ekpss-sinav-sonucu-ile-yapilan-yerlestirme-sonuclarina-iliskin-sayisal-bilgiler",
-      "date": "01.12.2026",
+      "date": "02.12.2026",
       "status": "review",
       "status_label": "İncelenmeli",
       "evidence": "Ortaöğretim/personel alımı ifadesi var; P94 şartı açıkça doğrulanamadı.",
       "deadline": "",
       "application_status": "Son başvuru tarihi metinden çıkarılamadı",
       "details": "2026-EKPSS: Sınav Sonucu ile Yapılan Yerleştirme Sonuçlarına İlişkin Sayısal Bilgiler | T.C. Ölçme, Seçme ve Yerleştirme Merkezi Başkanlığı 444 OSYM (6796) Eşdeğerlikler Dilekçe Hakkında Şifremi Unuttum Sonuç Belgesi Doğrulama Yasaklı ve İzinli Belgeler KURUMSAL Başkan Önceki Başkanlar Hakkında Teşkilat Mevzuat Koordinatörlükler e-Sınav Merkezleri ÖSYM ve Merkezî Sınavlar Tarihi 50. Yıl Özel Sayısı Faaliyet Bülteni E-İŞLEMLER Sonuçlar Ödemeler Aday İşlemleri Görevli İşlemleri SINAVLAR e-TEP YKS KPSS EKPSS ALES TUS YDS DGS DUS YDUS EUS YÖKDİL TR-YÖS Kurum Sınavları ve Diğerleri DUYURULAR İLETİŞİM Türkçe English Arabic Sınav Takvimi Türkçe English Arabic Sınav Takvimi Eşdeğerlikler Dilekçe Hak",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "1c3802f8a0b6533799c8",
@@ -160,14 +160,14 @@
       "domain": "www.osym.gov.tr",
       "title": "2 Şubat 2026 2026-EKPSS/Kura İle Engelli Kamu Personeli Yerleştirme: Sınav Sonucu İle Yapılan Yerleştirme Sonuçları Açıklandı",
       "url": "https://www.osym.gov.tr/2026ekpsskura-ile-engelli-kamu-personeli-yerlestirme-sinav-sonucu-ile-yapilan-yerlestirme-sonuclari-aciklandi",
-      "date": "01.12.2026",
+      "date": "02.12.2026",
       "status": "review",
       "status_label": "İncelenmeli",
       "evidence": "Ortaöğretim/personel alımı ifadesi var; P94 şartı açıkça doğrulanamadı.",
       "deadline": "",
       "application_status": "Son başvuru tarihi metinden çıkarılamadı",
       "details": "2026-EKPSS/Kura İle Engelli Kamu Personeli Yerleştirme: Sınav Sonucu İle Yapılan Yerleştirme Sonuçları Açıklandı | T.C. Ölçme, Seçme ve Yerleştirme Merkezi Başkanlığı 444 OSYM (6796) Eşdeğerlikler Dilekçe Hakkında Şifremi Unuttum Sonuç Belgesi Doğrulama Yasaklı ve İzinli Belgeler KURUMSAL Başkan Önceki Başkanlar Hakkında Teşkilat Mevzuat Koordinatörlükler e-Sınav Merkezleri ÖSYM ve Merkezî Sınavlar Tarihi 50. Yıl Özel Sayısı Faaliyet Bülteni E-İŞLEMLER Sonuçlar Ödemeler Aday İşlemleri Görevli İşlemleri SINAVLAR e-TEP YKS KPSS EKPSS ALES TUS YDS DGS DUS YDUS EUS YÖKDİL TR-YÖS Kurum Sınavları ve Diğerleri DUYURULAR İLETİŞİM Türkçe English Arabic Sınav Takvimi Türkçe English Arabic Sınav Takvim",
-      "is_new": true
+      "is_new": false
     }
   ]
 }
