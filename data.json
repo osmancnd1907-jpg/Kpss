@@ -1,8 +1,8 @@
 {
-  "updated_at": "08.12.2026 07:56",
-  "count": 9,
+  "updated_at": "08.12.2026 15:40",
+  "count": 10,
   "confirmed_count": 4,
-  "review_count": 5,
+  "review_count": 6,
   "items": [
     {
       "id": "15e3a012ba6f6fd52bd4",
@@ -47,7 +47,7 @@
       "deadline": "18.12.2026",
       "application_status": "Başvuru süresi devam ediyor",
       "details": "Günlük Resmî Gazete PDF'sinde P94 ve personel alımı ifadeleri bulundu. İlan metnindeki pozisyon şartlarını resmî PDF üzerinden kontrol edin.",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "39e499ecf9560ad302f6",
@@ -77,6 +77,21 @@
       "deadline": "",
       "application_status": "Son başvuru tarihi metinden çıkarılamadı",
       "details": "1 2026-YKS SPOR BİLİMLERİ İÇİN ÖZEL YETENEK SINAVI (ÖZYES) EK YERLEŞTİRME TERCİH KILAVUZU GENEL BİLGİLER 2026-2027 öğretim yılı için YKS kapsamında; yükseköğretim kurumlarının özel yetenek sınavı ile öğrenci alan spor programlarına kabul edilecek öğrenciler için merkezî yerleştirmede kontenjanı dolmayan veya yerleşen adayların kaydolmaması nedeniyle boş kalan kontenjanlara, ÖSYM tarafından ek yerleştir me yapılacaktır. Yerleştirme işleminde, 202 6-YKS Spor Bilimleri İçin Özel Yetenek Sınavı (ÖZYES) Kılavuzu ile bu kılavuzda yer alan ilke ve kurallar uy gulanacaktır. Bu sebeple tercih bildiriminde bulunacak adayların tercihlerini yapmadan önce kılavuzları dikkatle incelemeleri gerekmektedir. ",
+      "is_new": false
+    },
+    {
+      "id": "8abf7583400dda1bac80",
+      "source": "ÖSYM",
+      "domain": "dokuman.osym.gov.tr",
+      "title": "2026-ÖZYES Tercih Kılavuzu",
+      "url": "https://dokuman.osym.gov.tr/web/2026/9/2026-ozyes-tercih-kilavuzu-on-bilgi-joy4tt-22144107.pdf",
+      "date": "08.12.2026",
+      "status": "review",
+      "status_label": "İncelenmeli",
+      "evidence": "Ortaöğretim/personel alımı ifadesi var; P94 şartı açıkça doğrulanamadı.",
+      "deadline": "",
+      "application_status": "Son başvuru tarihi metinden çıkarılamadı",
+      "details": "1 2026-YKS SPOR BİLİMLERİ İÇİN ÖZEL YETENEK SINAVI (ÖZYES) TERCİH KILAVUZU GENEL BİLGİLER 2026-2027 öğretim yılı için YKS kapsamında; yükseköğretim kurumlarının özel yetenek sınavı ile öğrenci alan spor programlarına kabul edilecek öğrenciler, merkezi Özel Yetenek Sınavı (ÖZYES) sonuçlarına göre tercih bildiriminde bulunacaklar ve yükseköğretim programlarına Ölçme, Seçme ve Yerleştirme Merkezi Başkanlığı (ÖSYM) tarafından merkezi olarak yerleştirileceklerdir. Yerleştirme işleminde, 202 6-YKS Spor Bilimleri İçin Özel Yetenek Sınavı (ÖZYES) Kılavuzu ile bu kılavuzda yer alan ilke ve kurallar uygulanacaktır. Bu nedenle tercih bildiriminde bulunacak adayların tercihlerini yapmadan önce kılavuzla",
       "is_new": false
     },
     {
