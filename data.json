@@ -1,5 +1,5 @@
 {
-  "updated_at": "14.12.2026 09:04",
+  "updated_at": "14.12.2026 16:19",
   "count": 7,
   "confirmed_count": 2,
   "review_count": 5,
@@ -32,7 +32,7 @@
       "deadline": "",
       "application_status": "Son başvuru tarihi metinden çıkarılamadı",
       "details": "Günlük Resmî Gazete PDF'sinde P94 ve personel alımı ifadeleri bulundu. İlan metnindeki pozisyon şartlarını resmî PDF üzerinden kontrol edin.",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "1d3ebccf6ddb710fadf1",
