@@ -1,5 +1,5 @@
 {
-  "updated_at": "18.12.2026 07:39",
+  "updated_at": "18.12.2026 15:18",
   "count": 11,
   "confirmed_count": 4,
   "review_count": 7,
@@ -92,7 +92,7 @@
       "deadline": "",
       "application_status": "Son başvuru tarihi metinden çıkarılamadı",
       "details": "TABLO-1. Ortaöğretim Mezunlarının Tercihleri Arasında Gösterebileceği Kadro ve Pozisyonlar KPSS 2026-2 ÖSYM KODU SBB KAYIT NO KURUM ADI İSTİHDAM ŞEKLİ KADRO-ÜNVANI İL İLÇE TEŞKİLAT HİZMET SINIFI DERECE ADET Nit1 Nit2 Nit3 Nit4 Nit5 Nit6 102010101 78292 AFYONKARAHİSAR SAĞLIK BİLİMLERİ ÜNİVERSİTESİ SÖZLEŞMELİ PERSONEL DESTEK PERSONELİ AFYONKARAHİSAR TÜM İLÇELER MERKEZ 20 2001 6262 7248 7348 102010108 78291 AFYONKARAHİSAR SAĞLIK BİLİMLERİ ÜNİVERSİTESİ SÖZLEŞMELİ PERSONEL TEKNİSYEN AFYONKARAHİSAR TÜM İLÇELER MERKEZ 1 2071 102010115 76299 AĞRI İBRAHİM ÇEÇEN ÜNİVERSİTESİ SÖZLEŞMELİ PERSONEL DESTEK PERSONELİ AĞRI TÜM İLÇELER MERKEZ 1 2001 6514 7302 7348 102010122 76297 AĞRI İBRAHİM ÇEÇEN ÜNİVERSİTE",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "dd7861704b6e7e91eebc",
