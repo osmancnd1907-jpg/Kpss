@@ -1,8 +1,8 @@
 {
-  "updated_at": "19.12.2026 07:22",
-  "count": 11,
+  "updated_at": "19.12.2026 15:06",
+  "count": 10,
   "confirmed_count": 4,
-  "review_count": 7,
+  "review_count": 6,
   "items": [
     {
       "id": "e6730ed11f1a1802951d",
@@ -107,21 +107,6 @@
       "deadline": "",
       "application_status": "Son başvuru tarihi metinden çıkarılamadı",
       "details": "Alan Kod Alan Adı Dal Kod Dal Adı 6201 ACİL SAĞLIK HİZMETLERİ 101 ACİL TIP TEKNİSYENLİĞİ 6001 ADALET - DALI YOK 6001 ADALET 1 ZABIT KATİPLİĞİ 6001 ADALET 2 İNFAZ VE KORUMA 6002 AHŞAP TEKNOLOJİSİ - DALI YOK 6002 AHŞAP TEKNOLOJİSİ 1 MOBİLYA İMALATI 6002 AHŞAP TEKNOLOJİSİ 2 MOBİLYA DÖŞEME İMALATI 6002 AHŞAP TEKNOLOJİSİ 3 AHŞAP ÜST YÜZEY İŞLEMLERİ 6002 AHŞAP TEKNOLOJİSİ 4 AHŞAP SÜSLEME 6002 AHŞAP TEKNOLOJİSİ 5 AHŞAP İSKELET İMALATI 6002 AHŞAP TEKNOLOJİSİ 6 AHŞAP DOĞRAMA İMALATI 6002 AHŞAP TEKNOLOJİSİ 7 AHŞAP YAT VE TEKNE İMALATI 6002 AHŞAP TEKNOLOJİSİ 101 AHŞAP YAPI (DOĞRAMACILIK) 6326 AİHL MUSİKİ PROGAMI - DALI YOK 6003 AİLE VE TÜKETİCİ HİZMETLERİ - DALI YOK 6003 AİLE VE TÜKETİCİ HİZMETLERİ 1 Ç",
-      "is_new": false
-    },
-    {
-      "id": "1d3ebccf6ddb710fadf1",
-      "source": "ÖSYM",
-      "domain": "dokuman.osym.gov.tr",
-      "title": "2026 Özel Yetenek Sınavı (ÖZYES) Ek Tercih Kılavuzu",
-      "url": "https://dokuman.osym.gov.tr/web/2026/10/2026-ozel-yetenek-sinavi-ozyes-ek-tercih-kilavuzu-hcqb3z-27141254.pdf",
-      "date": "19.12.2026",
-      "status": "review",
-      "status_label": "İncelenmeli",
-      "evidence": "Ortaöğretim/personel alımı ifadesi var; P94 şartı açıkça doğrulanamadı.",
-      "deadline": "",
-      "application_status": "Son başvuru tarihi metinden çıkarılamadı",
-      "details": "1 2026-YKS SPOR BİLİMLERİ İÇİN ÖZEL YETENEK SINAVI (ÖZYES) EK YERLEŞTİRME TERCİH KILAVUZU GENEL BİLGİLER 2026-2027 öğretim yılı için YKS kapsamında; yükseköğretim kurumlarının özel yetenek sınavı ile öğrenci alan spor programlarına kabul edilecek öğrenciler için merkezî yerleştirmede kontenjanı dolmayan veya yerleşen adayların kaydolmaması nedeniyle boş kalan kontenjanlara, ÖSYM tarafından ek yerleştir me yapılacaktır. Yerleştirme işleminde, 202 6-YKS Spor Bilimleri İçin Özel Yetenek Sınavı (ÖZYES) Kılavuzu ile bu kılavuzda yer alan ilke ve kurallar uy gulanacaktır. Bu sebeple tercih bildiriminde bulunacak adayların tercihlerini yapmadan önce kılavuzları dikkatle incelemeleri gerekmektedir. ",
       "is_new": false
     },
     {
