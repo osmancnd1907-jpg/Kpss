@@ -1,8 +1,8 @@
 {
-  "updated_at": "23.12.2026 07:44",
-  "count": 11,
+  "updated_at": "23.12.2026 15:22",
+  "count": 9,
   "confirmed_count": 4,
-  "review_count": 7,
+  "review_count": 5,
   "items": [
     {
       "id": "77e605c3a61d75cc5c96",
@@ -77,36 +77,6 @@
       "deadline": "",
       "application_status": "Son başvuru tarihi metinden çıkarılamadı",
       "details": "KPSS-2026/2: Bazı Kamu Kurum ve Kuruluşlarının Kadro ve Pozisyonlarına Yerleştirme Yapmak İçin Tercih Kılavuzu ve Tablolar | T.C. Ölçme, Seçme ve Yerleştirme Merkezi Başkanlığı 444 OSYM (6796) Eşdeğerlikler Dilekçe Hakkında Şifremi Unuttum Sonuç Belgesi Doğrulama Yasaklı ve İzinli Belgeler KURUMSAL Başkan Önceki Başkanlar Hakkında Teşkilat Mevzuat Koordinatörlükler e-Sınav Merkezleri ÖSYM ve Merkezî Sınavlar Tarihi 50. Yıl Özel Sayısı Faaliyet Bülteni E-İŞLEMLER Sonuçlar Ödemeler Aday İşlemleri Görevli İşlemleri SINAVLAR e-TEP YKS KPSS EKPSS ALES TUS YDS DGS DUS YDUS EUS YÖKDİL TR-YÖS Kurum Sınavları ve Diğerleri İLETİŞİM Türkçe English Arabic Sınav Takvimi Türkçe English Arabic Sınav Takvim",
-      "is_new": false
-    },
-    {
-      "id": "afa892d7fde8752c2f50",
-      "source": "ÖSYM",
-      "domain": "dokuman.osym.gov.tr",
-      "title": "TABLO-1. Ortaöğretim Mezunlarının Tercihleri Arasında Gösterebileceği Kadro ve Pozisyonlar",
-      "url": "https://dokuman.osym.gov.tr/web/2026/12/tablo-1ortaogretim-mezunlarinin-tercihleri-arasinda-gosterebilecegi-kadro-ve-pozisyonlar-wc0ydr-16151005.pdf",
-      "date": "23.12.2026",
-      "status": "review",
-      "status_label": "İncelenmeli",
-      "evidence": "Ortaöğretim/personel alımı ifadesi var; P94 şartı açıkça doğrulanamadı.",
-      "deadline": "",
-      "application_status": "Son başvuru tarihi metinden çıkarılamadı",
-      "details": "TABLO-1. Ortaöğretim Mezunlarının Tercihleri Arasında Gösterebileceği Kadro ve Pozisyonlar KPSS 2026-2 ÖSYM KODU SBB KAYIT NO KURUM ADI İSTİHDAM ŞEKLİ KADRO-ÜNVANI İL İLÇE TEŞKİLAT HİZMET SINIFI DERECE ADET Nit1 Nit2 Nit3 Nit4 Nit5 Nit6 102010101 78292 AFYONKARAHİSAR SAĞLIK BİLİMLERİ ÜNİVERSİTESİ SÖZLEŞMELİ PERSONEL DESTEK PERSONELİ AFYONKARAHİSAR TÜM İLÇELER MERKEZ 20 2001 6262 7248 7348 102010108 78291 AFYONKARAHİSAR SAĞLIK BİLİMLERİ ÜNİVERSİTESİ SÖZLEŞMELİ PERSONEL TEKNİSYEN AFYONKARAHİSAR TÜM İLÇELER MERKEZ 1 2071 102010115 76299 AĞRI İBRAHİM ÇEÇEN ÜNİVERSİTESİ SÖZLEŞMELİ PERSONEL DESTEK PERSONELİ AĞRI TÜM İLÇELER MERKEZ 1 2001 6514 7302 7348 102010122 76297 AĞRI İBRAHİM ÇEÇEN ÜNİVERSİTE",
-      "is_new": false
-    },
-    {
-      "id": "dd7861704b6e7e91eebc",
-      "source": "ÖSYM",
-      "domain": "dokuman.osym.gov.tr",
-      "title": "Mezun Olunan Ortaöğretim Alan/Dallar",
-      "url": "https://dokuman.osym.gov.tr/web/2026/12/mezun-olunan-ortaogretim-alandallar-koco44-16152004.pdf",
-      "date": "23.12.2026",
-      "status": "review",
-      "status_label": "İncelenmeli",
-      "evidence": "Ortaöğretim/personel alımı ifadesi var; P94 şartı açıkça doğrulanamadı.",
-      "deadline": "",
-      "application_status": "Son başvuru tarihi metinden çıkarılamadı",
-      "details": "Alan Kod Alan Adı Dal Kod Dal Adı 6201 ACİL SAĞLIK HİZMETLERİ 101 ACİL TIP TEKNİSYENLİĞİ 6001 ADALET - DALI YOK 6001 ADALET 1 ZABIT KATİPLİĞİ 6001 ADALET 2 İNFAZ VE KORUMA 6002 AHŞAP TEKNOLOJİSİ - DALI YOK 6002 AHŞAP TEKNOLOJİSİ 1 MOBİLYA İMALATI 6002 AHŞAP TEKNOLOJİSİ 2 MOBİLYA DÖŞEME İMALATI 6002 AHŞAP TEKNOLOJİSİ 3 AHŞAP ÜST YÜZEY İŞLEMLERİ 6002 AHŞAP TEKNOLOJİSİ 4 AHŞAP SÜSLEME 6002 AHŞAP TEKNOLOJİSİ 5 AHŞAP İSKELET İMALATI 6002 AHŞAP TEKNOLOJİSİ 6 AHŞAP DOĞRAMA İMALATI 6002 AHŞAP TEKNOLOJİSİ 7 AHŞAP YAT VE TEKNE İMALATI 6002 AHŞAP TEKNOLOJİSİ 101 AHŞAP YAPI (DOĞRAMACILIK) 6326 AİHL MUSİKİ PROGAMI - DALI YOK 6003 AİLE VE TÜKETİCİ HİZMETLERİ - DALI YOK 6003 AİLE VE TÜKETİCİ HİZMETLERİ 1 Ç",
       "is_new": false
     },
     {
