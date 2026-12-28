@@ -1,5 +1,5 @@
 {
-  "updated_at": "28.12.2026 17:03",
+  "updated_at": "28.12.2026 23:58",
   "count": 9,
   "confirmed_count": 3,
   "review_count": 6,
@@ -62,7 +62,7 @@
       "deadline": "",
       "application_status": "Son başvuru tarihi metinden çıkarılamadı",
       "details": "Program Kodu Kurum Adı Kadro Ünvanı Kontenjan Sayısı Yerleşen Aday Sayısı Boş Kalan Kontenjan Sayısı En Küçük Puan En Büyük Puan 102010101 AFYONKARAHİSAR SAĞLIK BİLİMLERİ ÜNİVERSİTESİ / AFYONKARAHİSAR / MERKEZ DESTEK PERSONELİ 20 20 0 89,34129 92,80434 102010108 AFYONKARAHİSAR SAĞLIK BİLİMLERİ ÜNİVERSİTESİ / AFYONKARAHİSAR / MERKEZ TEKNİSYEN 1 1 0 82,86826 82,86826 102010115 AĞRI İBRAHİM ÇEÇEN ÜNİVERSİTESİ / AĞRI / MERKEZ DESTEK PERSONELİ 1 1 0 88,46718 88,46718 102010122 AĞRI İBRAHİM ÇEÇEN ÜNİVERSİTESİ / AĞRI / MERKEZ DESTEK PERSONELİ 9 9 0 90,57627 93,27608 102010129 AĞRI İBRAHİM ÇEÇEN ÜNİVERSİTESİ / AĞRI / MERKEZ TEKNİSYEN 1 1 0 88,27075 88,27075 102010136 AĞRI İBRAHİM ÇEÇEN ÜNİVERSİTESİ ",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "8e0b476ab6477169d43e",
